@@ -20,4 +20,5 @@
 **ここはコストの問題なので相談する**
 
 
+http://www11149uo.sakura.ne.jp/wordpress/
 
