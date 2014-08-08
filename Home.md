@@ -18,4 +18,10 @@ https://akismet.com/account/
 http://whitehatseo.jp/contactform7-mail-form-plugin/
   
 **メールの設定**  
-http://www.adminweb.jp/wordpress-plugin/list/index12.html
+http://www.adminweb.jp/wordpress-plugin/list/index12.html  
+
+
+
+### 導入したいやつ
+- http://bazubu.com/wp101/w3-total-cache
+- http://www.eyeta.jp/archives/908
