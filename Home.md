@@ -10,7 +10,7 @@ http://www.swag-clothing.net/admin
 
 #### wordpress設定系
 
-**スパム対策**
+**スパム対策**  
 http://www.adminweb.jp/wordpress-plugin/list/index1.html
 https://akismet.com/account/  
   
