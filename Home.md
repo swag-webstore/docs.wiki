@@ -20,7 +20,7 @@ http://whitehatseo.jp/contactform7-mail-form-plugin/
 **メールの設定**  
 http://www.adminweb.jp/wordpress-plugin/list/index12.html  
 
-画像
+**画像**
 https://www.o-st.biz/satsuei_net/swag0407/pc/
 https://www.o-st.biz/satsuei_net/swag0407/smart-phone/
 
